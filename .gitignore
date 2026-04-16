@@ -1,0 +1,24 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+
+# Python virtual environments
+backend/.venv/
+backend/.venv_local/
+venv/
+.venv/
+
+# Frontend dependencies/build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Local IDE/system files
+.cursor/
+.vscode/
+
+# Nested git metadata from exported folder
+Trash_classifier/.git/
